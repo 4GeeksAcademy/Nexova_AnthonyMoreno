@@ -1,16 +1,6 @@
-# Contexto de tu empresa
 
-**Reemplaza este contenido** por el contexto de la empresa que te hayan asignado:
-
-- **Brasaland** — `brasaland-BRIEFING.md` (cadena de restaurantes de comida a la parrilla, Colombia + EEUU)
-- **TrackFlow** — `trackflow-BRIEFING.md` (última milla y almacén, EEUU + España)
 - **Nexova** — `nexova-BRIEFING.md` (consultoría de RR. HH. y adquisición de talento, España + EEUU)
-- **HealthCore** — `healthcore-BRIEFING.md` (red de clínicas ambulatorias, EE.UU. + Reino Unido)
 
-Cada proyecto te indicará el archivo de contexto correcto. Usa su contenido para crear el contexto de tu proyecto y que todo el trabajo del proyecto y tus agentes de código de IA usen los mismos datos de dominio, nombres de campos y restricciones. No copies y pegues sus contenidos; procésalos primero con tus agentes.
+Nexova Solutions es una consultora de recursos humanos y selección de talento fundada en 2011, con sede en Valencia, España, y una oficina de expansión en Miami, Florida. La empresa cuenta con 120 empleados y factura aproximadamente 8 millones de dólares anuales a través de tres líneas de negocio: headhunting para perfiles de mandos medios y directivos, outsourcing de equipos de soporte al cliente para empresas tecnológicas, y formación corporativa en habilidades blandas y liderazgo.
 
----
-
-_Hasta que añadas tu contexto, mantén este placeholder para que la estructura del repositorio quede clara._
-
-_These instructions are also available in [English](./CONTEXT.md)._
+Los clientes de Nexova son medianas empresas — principalmente del sector tecnológico, retail y servicios financieros — que han decidido externalizar una parte o la totalidad de su gestión de talento. Vienen a Nexova porque encontrar a las personas adecuadas, formarlas y mantenerlas comprometidas es difícil, y Nexova lleva doce años construyendo la experiencia para hacerlo bien.
